@@ -43,8 +43,6 @@ adequate for the paths used in the sample and my input. -}
 fills :: [Point] -> (Point, Point) -> Bool
 fills points rect = not . any (crosses rect) $ adjacentPairs points
 
--- got 4748550468 but that's too high, so maybe I do need a better test
-
 main :: IO ()
 main = do
     points <- makeLoop <$> map parseCoords <$> lines <$> getContents
