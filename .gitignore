@@ -6,3 +6,4 @@ part1
 part2
 alt
 .ghc*
+*.pyc
