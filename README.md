@@ -1,6 +1,6 @@
 # Advent of Code 2025
 
-I didn't participate in this event synchronously, but I am going back to use it as practice. One of the things I am attempting with this one is using Haskell.
+I didn't participate in [this event](https://adventofcode.com/2025) synchronously, but I am going back to use it as practice. One of the things I am attempting with this one is using Haskell.
 
 1. [Secret Entrance](https://adventofcode.com/2025/day/1)
 1. [Gift Shop](https://adventofcode.com/2025/day/2)
@@ -13,3 +13,4 @@ I didn't participate in this event synchronously, but I am going back to use it 
 1. [Movie Theater](https://adventofcode.com/2025/day/9)
 1. [Factory](https://adventofcode.com/2025/day/10)
 1. [Reactor](https://adventofcode.com/2025/day/11)
+1. [Christmas Tree Farm](https://adventofcode.com/2025/day/12)
