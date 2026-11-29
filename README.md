@@ -12,3 +12,4 @@ I didn't participate in this event synchronously, but I am going back to use it 
 1. [Playground](https://adventofcode.com/2025/day/8)
 1. [Movie Theater](https://adventofcode.com/2025/day/9)
 1. [Factory](https://adventofcode.com/2025/day/10)
+1. [Reactor](https://adventofcode.com/2025/day/11)
